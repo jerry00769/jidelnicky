@@ -92,7 +92,8 @@
           "Polévka hovězí s játrovými knedlíčky",
           "Polévka z kysaného zelí s klobásou",
           "Polévka zelenin. s písmenky",
-          "Polévka zeleninová s rýžovými  vločkami"
+          "Polévka zeleninová s rýžovými  vločkami",
+          "Polévka  z hlívy ústřičné"
         ]
       },
       "main": {
@@ -289,7 +290,11 @@
           "Vepřové maso po mexicku, Rýže dušená",
           "Těstovinový salát s tuňákem",
           "Sekaná pečeně, Brambory",
-          "Špagety se sýrovou omáčkou"
+          "Špagety se sýrovou omáčkou",
+          "Rybí filé smažené, Brambory m.m.",
+          "Čínské nudle s kuřecím masem a zeleninou",
+          "Zbojnická hovězí pečeně, Rýže dušená",
+          "Smetanové brambory s brokolicí a šunkou"
         ]
       }
     },
@@ -2747,40 +2752,40 @@
             "category2": ""
           },
           {
-            "closed": true,
-            "soup": "",
-            "main": "",
+            "closed": false,
+            "soup": "Polévka  z hlívy ústřičné",
+            "main": "Rybí filé smažené, Brambory m.m.",
             "main2": "",
             "category": "",
             "category2": ""
           },
           {
-            "closed": true,
-            "soup": "",
-            "main": "",
+            "closed": false,
+            "soup": "Polévka hovězí se strouháním",
+            "main": "Čínské nudle s kuřecím masem a zeleninou",
             "main2": "",
             "category": "",
             "category2": ""
           },
           {
-            "closed": true,
-            "soup": "",
-            "main": "",
+            "closed": false,
+            "soup": "Polévka drožďová",
+            "main": "Zbojnická hovězí pečeně, Rýže dušená",
             "main2": "",
             "category": "",
             "category2": ""
           },
           {
-            "closed": true,
-            "soup": "",
-            "main": "",
+            "closed": false,
+            "soup": "Polévka čočková se zeleninou",
+            "main": "Smetanové brambory s brokolicí a šunkou",
             "main2": "",
             "category": "",
             "category2": ""
           }
         ],
-        "status": "unverified",
-        "source": "legacy-unverified"
+        "status": "definitive",
+        "source": "strava-5948"
       }
     ],
     "rules": {
@@ -2973,7 +2978,11 @@
         "Vepřové maso po mexicku, Rýže dušená": 1,
         "Těstovinový salát s tuňákem": 1,
         "Sekaná pečeně, Brambory": 1,
-        "Špagety se sýrovou omáčkou": 1
+        "Špagety se sýrovou omáčkou": 1,
+        "Rybí filé smažené, Brambory m.m.": 1,
+        "Čínské nudle s kuřecím masem a zeleninou": 1,
+        "Zbojnická hovězí pečeně, Rýže dušená": 1,
+        "Smetanové brambory s brokolicí a šunkou": 1
       },
       "soup": {
         "Polévka kuřecí s nudlemi": 5,
@@ -2983,7 +2992,7 @@
         "Polévka zelenin. s fridátovými nudlemi": 6,
         "Polévka zeleninová s quinoou": 4,
         "Polévka gulášová": 6,
-        "Polévka hovězí se strouháním": 4,
+        "Polévka hovězí se strouháním": 5,
         "Polévka květáková s červenou čočkou": 4,
         "Polévka z kysaného zelí": 3,
         "Polévka špenátová s vajíčkem": 5,
@@ -3012,7 +3021,7 @@
         "Polévka zelenin. s kroupami": 2,
         "Polévka zeleninová s drožďovými knedlíčky": 1,
         "Polévka krupicová maďarská": 1,
-        "Polévka čočková se zeleninou": 2,
+        "Polévka čočková se zeleninou": 3,
         "Polévka zelenin. s pohankou": 5,
         "Polévka zeleninová se sýrovým kapáním": 4,
         "Polévka hrachová s hrachovými krutony": 1,
@@ -3046,7 +3055,7 @@
         "Polévka zelenin. s ovesnými vločkami": 2,
         "Polévka hovězí s jáhly": 2,
         "Polévka cizrnová": 1,
-        "Polévka drožďová": 2,
+        "Polévka drožďová": 3,
         "Polévka hrachová": 3,
         "Polévka zelenin. s rýží": 2,
         "Polévka hovězí s játrovými knedlíčky": 1,
@@ -3064,7 +3073,8 @@
         "Polévka cibulová": 1,
         "Polévka hovězí s krupkami": 1,
         "Polévka zelenin. s písmenky": 1,
-        "Polévka zeleninová s rýžovými  vločkami": 1
+        "Polévka zeleninová s rýžovými  vločkami": 1,
+        "Polévka  z hlívy ústřičné": 1
       },
       "pair": {
         "Polévka kuřecí s nudlemi ||| Kovbojská pánev, Chléb": 1,
@@ -3300,7 +3310,11 @@
         "Polévka zeleninová s rýžovými  vločkami ||| Těstovinový salát s tuňákem": 1,
         "Polévka z kysaného zelí s klobásou ||| Nudle s mákem": 1,
         "Polévka zelenin. s pohankou ||| Sekaná pečeně, Brambory": 1,
-        "Polévka hovězí s vaječnou jíškou ||| Špagety se sýrovou omáčkou": 1
+        "Polévka hovězí s vaječnou jíškou ||| Špagety se sýrovou omáčkou": 1,
+        "Polévka  z hlívy ústřičné ||| Rybí filé smažené, Brambory m.m.": 1,
+        "Polévka hovězí se strouháním ||| Čínské nudle s kuřecím masem a zeleninou": 1,
+        "Polévka drožďová ||| Zbojnická hovězí pečeně, Rýže dušená": 1,
+        "Polévka čočková se zeleninou ||| Smetanové brambory s brokolicí a šunkou": 1
       }
     },
     "drafts": [],
@@ -3819,6 +3833,11 @@
         "source": "strava-5948",
         "signature": "[[false,\"Polévka zelenin. s písmenky\",\"Cizrnová kaše s cibulkou, Vejce vařené, Salát z červené řepy - příloha\",\"\"],[false,\"Polévka koprová (kulajda)\",\"Vepřové maso po mexicku, Rýže dušená\",\"\"],[false,\"Polévka zeleninová s rýžovými  vločkami\",\"Těstovinový salát s tuňákem\",\"\"],[false,\"Polévka z kysaného zelí s klobásou\",\"Nudle s mákem\",\"\"],[false,\"Polévka zelenin. s pohankou\",\"Sekaná pečeně, Brambory\",\"\"]]",
         "retrievedAt": "2026-11-18T13:27:44.901422+00:00"
+      },
+      "2026-11-30": {
+        "source": "strava-5948",
+        "signature": "[[false,\"Polévka hovězí s vaječnou jíškou\",\"Špagety se sýrovou omáčkou\",\"\"],[false,\"Polévka  z hlívy ústřičné\",\"Rybí filé smažené, Brambory m.m.\",\"\"],[false,\"Polévka hovězí se strouháním\",\"Čínské nudle s kuřecím masem a zeleninou\",\"\"],[false,\"Polévka drožďová\",\"Zbojnická hovězí pečeně, Rýže dušená\",\"\"],[false,\"Polévka čočková se zeleninou\",\"Smetanové brambory s brokolicí a šunkou\",\"\"]]",
+        "retrievedAt": "2026-11-28T17:29:54.781044+00:00"
       }
     },
     "stravaMealWeeks": {
@@ -4272,11 +4291,11 @@
     "dataVersion": 2,
     "catalogPartitionVersion": 1,
     "catalogAudit": {
-      "verified": 39,
-      "unverified": 14,
+      "verified": 40,
+      "unverified": 13,
       "mode": "partitioned",
       "legacyPending": false,
-      "mealsVerified": 9,
+      "mealsVerified": 8,
       "noPublishedMenu": 5,
       "unchecked": 0
     },
