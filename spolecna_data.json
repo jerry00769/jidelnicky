@@ -304,47 +304,45 @@
       "days": [
         {
           "closed": false,
-          "soup": "Polévka zelenin. s písmenky",
-          "main": "Cizrnová kaše s cibulkou, Vejce vařené, Salát z červené řepy - příloha",
-          "main2": "",
+          "soup": "Polévka zeleninová s celozrnnými knedlíčky",
+          "main": "Vepřová pečeně, Fazolové lusky na slanině, Brambory",
           "category": "",
+          "main2": "",
           "category2": ""
         },
         {
           "closed": false,
-          "soup": "Polévka koprová (kulajda)",
-          "main": "Vepřové maso po mexicku, Rýže dušená",
-          "main2": "",
+          "soup": "Polévka zel. vývar s dýňovým kapáním",
+          "main": "Obalované filé s brokolicí a sýrem, Brambory m.m.",
           "category": "",
+          "main2": "",
           "category2": ""
         },
         {
           "closed": false,
-          "soup": "Polévka zeleninová s rýžovými  vločkami",
-          "main": "Těstovinový salát s tuňákem",
-          "main2": "",
+          "soup": "Polévka pórková",
+          "main": "Lotrinské tagliatelle se sýrem",
           "category": "",
+          "main2": "",
           "category2": ""
         },
         {
           "closed": false,
-          "soup": "Polévka z kysaného zelí s klobásou",
-          "main": "Nudle s mákem",
-          "main2": "",
+          "soup": "Polévka zeleninová s hrachovými nudlemi",
+          "main": "Rybí filé smažené, Bramborová kaše - příloha",
           "category": "",
+          "main2": "",
           "category2": ""
         },
         {
           "closed": false,
-          "soup": "Polévka zelenin. s pohankou",
-          "main": "Sekaná pečeně, Brambory",
-          "main2": "",
+          "soup": "Polévka zeleninová s těstovinovou rýží",
+          "main": "Rizoto srbské",
           "category": "",
+          "main2": "",
           "category2": ""
         }
-      ],
-      "status": "definitive",
-      "source": "strava-5948"
+      ]
     },
     "history": [
       {
