@@ -295,7 +295,10 @@
           "Čínské nudle s kuřecím masem a zeleninou",
           "Zbojnická hovězí pečeně, Rýže dušená",
           "Smetanové brambory s brokolicí a šunkou",
-          "Burger s trhaným masem a zeleninou"
+          "Burger s trhaným masem a zeleninou",
+          "Kuře na způsob bažanta, Brambory",
+          "Hovězí pečeně na česneku, Bramborové knedlíky s cibulkou",
+          "Těstoviny s kuřecím masem a špenátem"
         ]
       }
     },
@@ -2834,6 +2837,53 @@
         ],
         "status": "definitive",
         "source": "strava-5948"
+      },
+      {
+        "week": "2026-12-14",
+        "days": [
+          {
+            "closed": false,
+            "soup": "Polévka květáková",
+            "main": "Rizoto srbské, Okurka sterilovaná - příloha",
+            "main2": "",
+            "category": "",
+            "category2": ""
+          },
+          {
+            "closed": false,
+            "soup": "Polévka z rybího filé",
+            "main": "Kuře na způsob bažanta, Brambory",
+            "main2": "",
+            "category": "",
+            "category2": ""
+          },
+          {
+            "closed": false,
+            "soup": "Polévka gulášová",
+            "main": "Losos přírodní, Brambory m.m.",
+            "main2": "",
+            "category": "",
+            "category2": ""
+          },
+          {
+            "closed": false,
+            "soup": "Polévka pórková s vejci",
+            "main": "Hovězí pečeně na česneku, Bramborové knedlíky s cibulkou",
+            "main2": "",
+            "category": "",
+            "category2": ""
+          },
+          {
+            "closed": false,
+            "soup": "Polévka hovězí s jáhly",
+            "main": "Těstoviny s kuřecím masem a špenátem",
+            "main2": "",
+            "category": "",
+            "category2": ""
+          }
+        ],
+        "status": "definitive",
+        "source": "strava-5948"
       }
     ],
     "rules": {
@@ -2916,7 +2966,7 @@
         "Rožnovské halušky (střapačky) s uzeným masem": 2,
         "Kuře na paprice, Houskové knedlíky (kynuté)": 2,
         "Holandský řízek, Bramborová kaše - příloha": 1,
-        "Losos přírodní, Brambory m.m.": 1,
+        "Losos přírodní, Brambory m.m.": 2,
         "Kuřecí nudličky se sýrovou omáčkou, Těstoviny": 2,
         "Vepřová pečeně selská, Bramborové knedlíky (směs), Špenát dušený": 1,
         "Hrachová kaše s cibulkou, Vejce vařené, Salát z červené řepy - příloha": 1,
@@ -2943,7 +2993,7 @@
         "Vepřová pečeně selská, Špenát dušený, Karlovarský knedlík": 1,
         "Karbanátky pečené, Bramborová kaše - příloha": 1,
         "Těstoviny se sýrovou omáčkou": 1,
-        "Rizoto srbské, Okurka sterilovaná - příloha": 1,
+        "Rizoto srbské, Okurka sterilovaná - příloha": 2,
         "Hejk pečený na bylinkovém másle, Brambory": 1,
         "Bramborák": 1,
         "Vepřový řízek přírodní, Kuskus - příloha": 1,
@@ -3031,16 +3081,19 @@
         "Čínské nudle s kuřecím masem a zeleninou": 1,
         "Zbojnická hovězí pečeně, Rýže dušená": 1,
         "Smetanové brambory s brokolicí a šunkou": 1,
-        "Burger s trhaným masem a zeleninou": 1
+        "Burger s trhaným masem a zeleninou": 1,
+        "Kuře na způsob bažanta, Brambory": 1,
+        "Hovězí pečeně na česneku, Bramborové knedlíky s cibulkou": 1,
+        "Těstoviny s kuřecím masem a špenátem": 1
       },
       "soup": {
         "Polévka kuřecí s nudlemi": 5,
         "Polévka koprová (kulajda)": 4,
         "Polévka zelenin. s drožďovými knedlíčky": 4,
-        "Polévka z rybího filé": 2,
+        "Polévka z rybího filé": 3,
         "Polévka zelenin. s fridátovými nudlemi": 6,
         "Polévka zeleninová s quinoou": 4,
-        "Polévka gulášová": 6,
+        "Polévka gulášová": 7,
         "Polévka hovězí se strouháním": 5,
         "Polévka květáková s červenou čočkou": 4,
         "Polévka z kysaného zelí": 3,
@@ -3062,7 +3115,7 @@
         "Polévka zeleninová zahuštěná červenou čočkou": 4,
         "Polévka hovězí s kapáním": 2,
         "Polévka česneková s bramborem a vejcem": 2,
-        "Polévka květáková": 5,
+        "Polévka květáková": 6,
         "Polévka fazolová se zeleninou": 3,
         "Polévka hovězí s játrovými noky": 3,
         "Polévka vývar s drobením": 1,
@@ -3102,7 +3155,7 @@
         "Polévka kmínová s vejcem": 1,
         "Polévka hovězí s česnekovými krutony": 1,
         "Polévka zelenin. s ovesnými vločkami": 2,
-        "Polévka hovězí s jáhly": 2,
+        "Polévka hovězí s jáhly": 3,
         "Polévka cizrnová": 1,
         "Polévka drožďová": 3,
         "Polévka hrachová": 3,
@@ -3112,7 +3165,7 @@
         "Polévka z batátových brambor": 2,
         "Polévka z kysaného zelí s klobásou": 2,
         "Polévka cibulová se sýrem": 1,
-        "Polévka pórková s vejci": 2,
+        "Polévka pórková s vejci": 3,
         "Polévka ze zahradních jahod": 1,
         "Polévka mrkvová": 3,
         "Polévka hovězí s kapustou a rýží": 2,
@@ -3368,7 +3421,12 @@
         "Polévka celerová se smaženým hráškem ||| Kuře na paprice, Těstoviny": 1,
         "Polévka zeleninová s celozrnnými knedlíčky ||| Burger s trhaným masem a zeleninou": 1,
         "Polévka mrkvová ||| Španělský ptáček rozházený, Rýže dušená": 1,
-        "Polévka hovězí s kapustou a rýží ||| Vinná klobása smažená přírodní, Bramborová kaše - příloha": 1
+        "Polévka hovězí s kapustou a rýží ||| Vinná klobása smažená přírodní, Bramborová kaše - příloha": 1,
+        "Polévka květáková ||| Rizoto srbské, Okurka sterilovaná - příloha": 1,
+        "Polévka z rybího filé ||| Kuře na způsob bažanta, Brambory": 1,
+        "Polévka gulášová ||| Losos přírodní, Brambory m.m.": 1,
+        "Polévka pórková s vejci ||| Hovězí pečeně na česneku, Bramborové knedlíky s cibulkou": 1,
+        "Polévka hovězí s jáhly ||| Těstoviny s kuřecím masem a špenátem": 1
       }
     },
     "drafts": [],
@@ -3897,6 +3955,11 @@
         "source": "strava-5948",
         "signature": "[[false,\"Polévka hovězí s vaječnou jíškou\",\"Fazole a la Katův šleh, Chléb\",\"\"],[false,\"Polévka celerová se smaženým hráškem\",\"Kuře na paprice, Těstoviny\",\"\"],[false,\"Polévka zeleninová s celozrnnými knedlíčky\",\"Burger s trhaným masem a zeleninou\",\"\"],[false,\"Polévka mrkvová\",\"Španělský ptáček rozházený, Rýže dušená\",\"\"],[false,\"Polévka hovězí s kapustou a rýží\",\"Vinná klobása smažená přírodní, Bramborová kaše - příloha\",\"\"]]",
         "retrievedAt": "2026-12-01T19:19:02.816052+00:00"
+      },
+      "2026-12-14": {
+        "source": "strava-5948",
+        "signature": "[[false,\"Polévka květáková\",\"Rizoto srbské, Okurka sterilovaná - příloha\",\"\"],[false,\"Polévka z rybího filé\",\"Kuře na způsob bažanta, Brambory\",\"\"],[false,\"Polévka gulášová\",\"Losos přírodní, Brambory m.m.\",\"\"],[false,\"Polévka pórková s vejci\",\"Hovězí pečeně na česneku, Bramborové knedlíky s cibulkou\",\"\"],[false,\"Polévka hovězí s jáhly\",\"Těstoviny s kuřecím masem a špenátem\",\"\"]]",
+        "retrievedAt": "2026-12-13T06:27:00.018557+00:00"
       }
     },
     "stravaMealWeeks": {
@@ -4350,7 +4413,7 @@
     "dataVersion": 2,
     "catalogPartitionVersion": 1,
     "catalogAudit": {
-      "verified": 41,
+      "verified": 42,
       "unverified": 13,
       "mode": "partitioned",
       "legacyPending": false,
