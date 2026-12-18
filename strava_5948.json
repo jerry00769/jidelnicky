@@ -1,7 +1,7 @@
 {
   "cafeteria": "5948",
   "status": "received",
-  "fetched_at_utc": "2026-12-18T18:56:00.112667+00:00",
+  "fetched_at_utc": "2026-12-18T23:43:03.884495+00:00",
   "weeks": [
     {
       "week": "2025-09-29",
@@ -1344,7 +1344,7 @@
     }
   },
   "note": "Úplné týdny a doložené jednotlivé dny Strava.cz 5948. Chybějící menu není potvrzením uzavření.",
-  "retrievedAt": "2026-12-18T18:56:00.112667+00:00",
+  "retrievedAt": "2026-12-18T23:43:03.884495+00:00",
   "sourceDocuments": [
     {
       "month": "202509",
@@ -1474,21 +1474,21 @@
       "month": "202611",
       "url": "https://strava.cz/Strava/Stravnik/JidelnickyHistorie?zarizeni=5948&datum=202611",
       "sha256": "1abb9662d62ed5ed8734ef7d159cb24153e693705f2bd5a27d938e0f25aa4baa",
-      "retrievedAt": "2026-12-18T18:55:56.875354+00:00",
+      "retrievedAt": "2026-12-18T23:42:59.893412+00:00",
       "days": 21
     },
     {
       "month": "202612",
       "url": "https://strava.cz/Strava/Stravnik/JidelnickyHistorie?zarizeni=5948&datum=202612",
-      "sha256": "2b57b665a8d4103c8f2dbb8b31fa361ca5aa3f97b412a6ce7c65228887bb3f85",
-      "retrievedAt": "2026-12-18T18:55:56.875354+00:00",
-      "days": 13
+      "sha256": "fbfb88ba51ccdb69074083acfde3e23f49f24e7f7841633b34d4749ab8c22c63",
+      "retrievedAt": "2026-12-18T23:42:59.893412+00:00",
+      "days": 14
     },
     {
       "month": "202701",
       "url": "https://strava.cz/Strava/Stravnik/JidelnickyHistorie?zarizeni=5948&datum=202701",
       "sha256": "4abebddb32d6dbaa3e086bccb958f51841534c9197e2a65230393c55f8e0edfa",
-      "retrievedAt": "2026-12-18T18:55:56.875354+00:00",
+      "retrievedAt": "2026-12-18T23:42:59.893412+00:00",
       "days": 0
     }
   ],
@@ -2321,14 +2321,14 @@
         "month": "202611",
         "url": "https://strava.cz/Strava/Stravnik/JidelnickyHistorie?zarizeni=5948&datum=202611",
         "sha256": "1abb9662d62ed5ed8734ef7d159cb24153e693705f2bd5a27d938e0f25aa4baa",
-        "retrievedAt": "2026-12-18T18:55:56.875354+00:00",
+        "retrievedAt": "2026-12-18T23:42:59.893412+00:00",
         "days": 21
       },
       {
         "url": "https://app.strava.cz/api/jidelnicky",
         "cafeteria": "5948",
-        "retrievedAt": "2026-12-18T18:55:56.875354+00:00",
-        "sha256": "fb7c6db1b7b1035362749323e869ba40765d22ed63249de9b5333797069a17b8"
+        "retrievedAt": "2026-12-18T23:42:59.893412+00:00",
+        "sha256": "025682b3025b030529c1d933934cc5d77c01494dc217c564340a358056403ae1"
       }
     ],
     "2026-11-09": [
@@ -2336,14 +2336,14 @@
         "month": "202611",
         "url": "https://strava.cz/Strava/Stravnik/JidelnickyHistorie?zarizeni=5948&datum=202611",
         "sha256": "1abb9662d62ed5ed8734ef7d159cb24153e693705f2bd5a27d938e0f25aa4baa",
-        "retrievedAt": "2026-12-18T18:55:56.875354+00:00",
+        "retrievedAt": "2026-12-18T23:42:59.893412+00:00",
         "days": 21
       },
       {
         "url": "https://app.strava.cz/api/jidelnicky",
         "cafeteria": "5948",
-        "retrievedAt": "2026-12-18T18:55:56.875354+00:00",
-        "sha256": "fb7c6db1b7b1035362749323e869ba40765d22ed63249de9b5333797069a17b8"
+        "retrievedAt": "2026-12-18T23:42:59.893412+00:00",
+        "sha256": "025682b3025b030529c1d933934cc5d77c01494dc217c564340a358056403ae1"
       }
     ],
     "2026-11-23": [
@@ -2351,14 +2351,14 @@
         "month": "202611",
         "url": "https://strava.cz/Strava/Stravnik/JidelnickyHistorie?zarizeni=5948&datum=202611",
         "sha256": "1abb9662d62ed5ed8734ef7d159cb24153e693705f2bd5a27d938e0f25aa4baa",
-        "retrievedAt": "2026-12-18T18:55:56.875354+00:00",
+        "retrievedAt": "2026-12-18T23:42:59.893412+00:00",
         "days": 21
       },
       {
         "url": "https://app.strava.cz/api/jidelnicky",
         "cafeteria": "5948",
-        "retrievedAt": "2026-12-18T18:55:56.875354+00:00",
-        "sha256": "fb7c6db1b7b1035362749323e869ba40765d22ed63249de9b5333797069a17b8"
+        "retrievedAt": "2026-12-18T23:42:59.893412+00:00",
+        "sha256": "025682b3025b030529c1d933934cc5d77c01494dc217c564340a358056403ae1"
       }
     ],
     "2026-11-30": [
@@ -2366,51 +2366,51 @@
         "month": "202611",
         "url": "https://strava.cz/Strava/Stravnik/JidelnickyHistorie?zarizeni=5948&datum=202611",
         "sha256": "1abb9662d62ed5ed8734ef7d159cb24153e693705f2bd5a27d938e0f25aa4baa",
-        "retrievedAt": "2026-12-18T18:55:56.875354+00:00",
+        "retrievedAt": "2026-12-18T23:42:59.893412+00:00",
         "days": 21
       },
       {
         "month": "202612",
         "url": "https://strava.cz/Strava/Stravnik/JidelnickyHistorie?zarizeni=5948&datum=202612",
-        "sha256": "2b57b665a8d4103c8f2dbb8b31fa361ca5aa3f97b412a6ce7c65228887bb3f85",
-        "retrievedAt": "2026-12-18T18:55:56.875354+00:00",
-        "days": 13
+        "sha256": "fbfb88ba51ccdb69074083acfde3e23f49f24e7f7841633b34d4749ab8c22c63",
+        "retrievedAt": "2026-12-18T23:42:59.893412+00:00",
+        "days": 14
       },
       {
         "url": "https://app.strava.cz/api/jidelnicky",
         "cafeteria": "5948",
-        "retrievedAt": "2026-12-18T18:55:56.875354+00:00",
-        "sha256": "fb7c6db1b7b1035362749323e869ba40765d22ed63249de9b5333797069a17b8"
+        "retrievedAt": "2026-12-18T23:42:59.893412+00:00",
+        "sha256": "025682b3025b030529c1d933934cc5d77c01494dc217c564340a358056403ae1"
       }
     ],
     "2026-12-07": [
       {
         "month": "202612",
         "url": "https://strava.cz/Strava/Stravnik/JidelnickyHistorie?zarizeni=5948&datum=202612",
-        "sha256": "2b57b665a8d4103c8f2dbb8b31fa361ca5aa3f97b412a6ce7c65228887bb3f85",
-        "retrievedAt": "2026-12-18T18:55:56.875354+00:00",
-        "days": 13
+        "sha256": "fbfb88ba51ccdb69074083acfde3e23f49f24e7f7841633b34d4749ab8c22c63",
+        "retrievedAt": "2026-12-18T23:42:59.893412+00:00",
+        "days": 14
       },
       {
         "url": "https://app.strava.cz/api/jidelnicky",
         "cafeteria": "5948",
-        "retrievedAt": "2026-12-18T18:55:56.875354+00:00",
-        "sha256": "fb7c6db1b7b1035362749323e869ba40765d22ed63249de9b5333797069a17b8"
+        "retrievedAt": "2026-12-18T23:42:59.893412+00:00",
+        "sha256": "025682b3025b030529c1d933934cc5d77c01494dc217c564340a358056403ae1"
       }
     ],
     "2026-12-14": [
       {
         "month": "202612",
         "url": "https://strava.cz/Strava/Stravnik/JidelnickyHistorie?zarizeni=5948&datum=202612",
-        "sha256": "2b57b665a8d4103c8f2dbb8b31fa361ca5aa3f97b412a6ce7c65228887bb3f85",
-        "retrievedAt": "2026-12-18T18:55:56.875354+00:00",
-        "days": 13
+        "sha256": "fbfb88ba51ccdb69074083acfde3e23f49f24e7f7841633b34d4749ab8c22c63",
+        "retrievedAt": "2026-12-18T23:42:59.893412+00:00",
+        "days": 14
       },
       {
         "url": "https://app.strava.cz/api/jidelnicky",
         "cafeteria": "5948",
-        "retrievedAt": "2026-12-18T18:55:56.875354+00:00",
-        "sha256": "fb7c6db1b7b1035362749323e869ba40765d22ed63249de9b5333797069a17b8"
+        "retrievedAt": "2026-12-18T23:42:59.893412+00:00",
+        "sha256": "025682b3025b030529c1d933934cc5d77c01494dc217c564340a358056403ae1"
       }
     ]
   }
